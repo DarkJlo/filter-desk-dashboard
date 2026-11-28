@@ -5160,3 +5160,35 @@
 2026-11-28T11:28:45+00:00 | KILL  | 6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump | missing data: ohlcv
 2026-11-28T11:28:45+00:00 | KILL  | Yd2WuFb2dBiiSbtY4m5kwBpfPdzLVtQaAUPv1ThqUmB | on-chain token2022: transfer fee 3.0%; on-chain top10 43.2% > 30.0%; on-chain single holder 10.0% > 10.0%
 2026-11-28T11:28:46+00:00 | KILL  | uSXMM6pcvCPzeHYvjFMfG2SevLYG3efv3tbNEhmLMn8 | high risk score (raw=26500, norm=63); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: High market cap per holder; danger: Low Liquidity; warn: Copycat token; warn: Low amount of LP Providers
+2026-11-28T22:13:31+00:00 | KILL  | GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump | graph-detected insiders: 74; insider networks detected; creator still holds 0.229%
+2026-11-28T22:13:32+00:00 | KILL  | 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump | graph-detected insiders: 385; insider networks detected
+2026-11-28T22:13:33+00:00 | KILL  | 6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j | missing data: ohlcv
+2026-11-28T22:13:33+00:00 | PASS  | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | clean
+2026-11-28T22:13:34+00:00 | KILL  | HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump | dead pump: -72% from ATH, volume declining
+2026-11-28T22:13:35+00:00 | KILL  | ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump | dead pump: -89% from ATH, lower lows
+2026-11-28T22:13:36+00:00 | KILL  | 38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump | graph-detected insiders: 59; insider networks detected
+2026-11-28T22:13:37+00:00 | KILL  | 9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump | high risk score (raw=7201, norm=45); danger: Creator history of rugged tokens; graph-detected insiders: 1190; insider networks detected; creator still holds 0.000%
+2026-11-28T22:13:37+00:00 | KILL  | HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump | graph-detected insiders: 9665; insider networks detected
+2026-11-28T22:13:38+00:00 | KILL  | ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump | bundlers: same-slot buyer groups hold 24.3% >= 20.0%
+2026-11-28T22:13:39+00:00 | KILL  | HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump | graph-detected insiders: 22; insider networks detected
+2026-11-28T22:13:40+00:00 | KILL  | BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump | top10 non-LP holders 32.2% > 30.0%; single holder 10.3% > 10.0%; on-chain top10 32.4% > 30.0%; on-chain single holder 10.3% > 10.0%
+2026-11-28T22:13:41+00:00 | KILL  | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | graph-detected insiders: 19; insider networks detected; creator still holds 0.204%
+2026-11-28T22:13:42+00:00 | KILL  | BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump | top10 non-LP holders 39.4% > 30.0%; single holder 15.6% > 10.0%; graph-detected insiders: 59; insider networks detected; creator still holds 3.906%; on-chain top10 39.4% > 30.0%; on-chain single holder 15.6% > 10.0%
+2026-11-28T22:13:42+00:00 | KILL  | 7Kn92xBncvzp8FUrmZKFnEDd7wS3iLAugr5A8vWBpump | graph-detected insiders: 5; insider networks detected
+2026-11-28T22:13:43+00:00 | KILL  | Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump | creator still holds 0.144%
+2026-11-28T22:13:44+00:00 | KILL  | H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF | high risk score (raw=13827, norm=55); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Single holder ownership; warn: Low amount of LP Providers; top10 non-LP holders 41.6% > 30.0%; single holder 24.3% > 10.0%; creator still holds 24.277%; lopsided h24 buys/sells 23354/7747; on-chain top10 41.8% > 30.0%; on-chain single holder 24.3% > 10.0%
+2026-11-28T22:13:45+00:00 | KILL  | DwTW8hyUXoBNNC79uPMQAkDiUoLPqzUbprfaUNd7Pwu4 | high risk score (raw=11500, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers; creator still holds 25.179%; on-chain top10 44.5% > 30.0%; on-chain single holder 25.2% > 10.0%; holder data mismatch (rugcheck 19.2% vs on-chain 44.5%)
+2026-11-28T22:13:46+00:00 | KILL  | DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump | top10 non-LP holders 34.1% > 30.0%; single holder 12.6% > 10.0%; on-chain top10 34.1% > 30.0%; on-chain single holder 12.6% > 10.0%
+2026-11-28T22:13:46+00:00 | KILL  | AZ8B6FC8ziNh8xrAduDZ3ZmDLEJK2CDdJNEeYm32hRx | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers; lopsided h24 buys/sells 4012/1856
+2026-11-28T22:13:47+00:00 | KILL  | 3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f | graph-detected insiders: 188; insider networks detected
+2026-11-28T22:13:48+00:00 | KILL  | 63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump | graph-detected insiders: 11; insider networks detected; creator still holds 0.003%
+2026-11-28T22:13:49+00:00 | KILL  | 52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump | graph-detected insiders: 4; insider networks detected; creator still holds 0.008%
+2026-11-28T22:13:49+00:00 | KILL  | EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump | graph-detected insiders: 9; insider networks detected
+2026-11-28T22:13:50+00:00 | KILL  | AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend | warn: Single holder ownership; top10 non-LP holders 31.1% > 30.0%; single holder 20.2% > 10.0%; graph-detected insiders: 216; insider networks detected; token2022: transfer fee 1.0%; on-chain token2022: transfer fee 1.0%; on-chain top10 31.5% > 30.0%; on-chain single holder 20.2% > 10.0%
+2026-11-28T22:13:51+00:00 | KILL  | 8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump | graph-detected insiders: 4; insider networks detected
+2026-11-28T22:13:52+00:00 | KILL  | CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump | graph-detected insiders: 26; insider networks detected; lopsided h24 buys/sells 6234/1893; on-chain top10 32.3% > 30.0%
+2026-11-28T22:13:53+00:00 | KILL  | F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump | high risk score (raw=17090, norm=58); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Single holder ownership; danger: Low Liquidity; holder data mismatch (rugcheck 47.0% vs on-chain 22.3%)
+2026-11-28T22:13:53+00:00 | KILL  | 7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump | high risk score (raw=14401, norm=55); danger: Creator history of rugged tokens; graph-detected insiders: 11; insider networks detected; creator still holds 0.387%
+2026-11-28T22:13:54+00:00 | KILL  | 4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy | high risk score (raw=17186, norm=58); LP locked only 0.0%; danger: Large Amount of LP Unlocked; danger: Single holder ownership; warn: High holder concentration; warn: Low amount of LP Providers; top10 non-LP holders 52.1% > 30.0%; single holder 46.7% > 10.0%; creator still holds 46.657%; on-chain top10 52.1% > 30.0%; on-chain single holder 46.7% > 10.0%
+2026-11-28T22:13:55+00:00 | KILL  | 2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump | lopsided h24 buys/sells 11805/1908
+2026-11-28T22:13:56+00:00 | KILL  | Ao7cZMwewQkqAHU2n3UKfT7zqdruWk1epBbm86RRetZi | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers; lopsided h24 buys/sells 32029/14132
