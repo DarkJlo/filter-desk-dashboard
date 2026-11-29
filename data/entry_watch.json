@@ -85,6 +85,23 @@
    ],
    "symbol": "chego"
   },
+  "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
+   "checks": 1,
+   "fdv": 195007,
+   "first_label": "WAIT",
+   "first_wait": "2026-11-28T22:13:33.888411+00:00",
+   "label": "WAIT",
+   "last_check": "2026-11-29T01:40:20+00:00",
+   "liq": 62496.31,
+   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+   "pass_ts": "2026-11-28T22:13:33.888411+00:00",
+   "reasons": [
+    "15m: still making lower lows",
+    "5m: no confirmed higher low yet"
+   ],
+   "status": "watching",
+   "symbol": "STEADY"
+  },
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": {
    "checks": 3,
    "fdv": 138109,
@@ -199,24 +216,6 @@
    ],
    "status": "expired",
    "symbol": "earball"
-  },
-  "Fvv62MhgjrXpvXmKcLci2HoiCAxFmSkUm1Niamvipump": {
-   "checks": 4,
-   "expired_at": "2026-11-22T22:49:09+00:00",
-   "fdv": 41374,
-   "first_label": "WAIT",
-   "first_wait": "2026-11-21T20:55:03.578591+00:00",
-   "label": "WAIT",
-   "last_check": "2026-11-22T17:24:08+00:00",
-   "liq": 14526.71,
-   "mint": "Fvv62MhgjrXpvXmKcLci2HoiCAxFmSkUm1Niamvipump",
-   "pass_ts": "2026-11-21T20:55:03.578591+00:00",
-   "reasons": [
-    "15m: still making lower lows (new low in the last candles)",
-    "5m: still making lower lows (new low in the last candles)"
-   ],
-   "status": "expired",
-   "symbol": "nma"
   },
   "GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6": {
    "checks": 2,
@@ -348,6 +347,6 @@
    "symbol": "shep"
   }
  },
- "updated": "2026-11-28T20:35:34+00:00",
+ "updated": "2026-11-29T01:40:20+00:00",
  "window_h": 24
 }
