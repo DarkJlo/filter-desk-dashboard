@@ -1,6 +1,22 @@
 {
  "min_liq": 10000,
  "tokens": {
+  "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": {
+   "checks": 0,
+   "fdv": 1656,
+   "first_label": "WAIT",
+   "first_wait": "2026-11-29T11:35:29.395980+00:00",
+   "label": null,
+   "last_check": "2026-11-29T18:18:56+00:00",
+   "liq": 1832.92,
+   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+   "pass_ts": "2026-11-29T11:35:29.395980+00:00",
+   "reasons": [
+    "liquidity $2K < $10K; entry check skipped"
+   ],
+   "status": "low_liq",
+   "symbol": "MemeGuys"
+  },
   "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": {
    "checks": 2,
    "expired_at": "2026-11-28T12:23:43+00:00",
@@ -88,20 +104,48 @@
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "checks": 2,
    "fdv": 261250,
+   "fdv_at_check": 324242,
+   "fdv_at_flip": 324242,
    "first_label": "WAIT",
    "first_wait": "2026-11-28T22:13:33.888411+00:00",
-   "label": "WAIT",
-   "last_check": "2026-11-29T09:27:43+00:00",
+   "flipped_at": "2026-11-29T11:35:26.577998+00:00",
+   "flipped_by": "scan",
+   "gate": {
+    "action": "BUY",
+    "action_reasons": [
+     "top traders checked, no shared-funder cluster",
+     "liquidity $80K"
+    ],
+    "block": false,
+    "flags": "bundled_launch, bundler, 1x killed",
+    "gate_version": "r10.7.3-2026-11-07",
+    "hard_block": false,
+    "prior_kills": 1,
+    "reasons": [],
+    "tags": [
+     "bundled_launch",
+     "bundler",
+     "lp_unverified",
+     "rc_down"
+    ],
+    "trader_note": "",
+    "trader_tier": null,
+    "tt_checked": true,
+    "tt_line": "Top traders (15, last ~24h): 1 fresh <7d, 0 share a non-CEX funder, 11 CEX-funded, 8 still holding, 7 sold out \u00b7 tier: none"
+   },
+   "issue": 21,
+   "label": "OK",
+   "last_check": "2026-11-29T18:18:56+00:00",
    "liq": 72434.82,
+   "liq_at_flip": 80252.48,
    "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "pass_ts": "2026-11-28T22:13:33.888411+00:00",
+   "pass_ts": "2026-11-29T11:35:26.577998+00:00",
    "reasons": [
-    "holding higher low (39% below high)",
-    "15m higher low held (+6% over prior low)",
-    "5m higher low held (+6% over prior low)",
-    "crash guard: 61% of 24h high (r10.7.3)"
+    "holding higher low (25% below high)",
+    "15m higher low held (+11% over prior low)",
+    "5m higher low held (+1% over prior low)"
    ],
-   "status": "watching",
+   "status": "flipped",
    "symbol": "STEADY"
   },
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": {
@@ -202,6 +246,22 @@
    ],
    "symbol": "hacked"
   },
+  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
+   "checks": 1,
+   "fdv": 525250,
+   "first_label": "WAIT",
+   "first_wait": "2026-11-29T11:35:31.098446+00:00",
+   "label": "WAIT",
+   "last_check": "2026-11-29T18:18:56+00:00",
+   "liq": 126546.87,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "pass_ts": "2026-11-29T11:35:31.098446+00:00",
+   "reasons": [
+    "15m: no confirmed higher low yet"
+   ],
+   "status": "watching",
+   "symbol": "CEO"
+  },
   "FryQiSLqU7NfPvpQJRiYrVuvRRW66uB4FLorrKmjpump": {
    "checks": 1,
    "expired_at": "2026-11-24T12:56:26+00:00",
@@ -300,55 +360,8 @@
    ],
    "status": "flipped",
    "symbol": "BRUH"
-  },
-  "SPHFHU7sz2EZQYqyxMrZjgFdiYSCXJxRBE4giAjpump": {
-   "checks": 2,
-   "fdv": 148384,
-   "fdv_at_check": 66748,
-   "fdv_at_flip": 148384,
-   "first_label": "WAIT",
-   "first_wait": "2026-11-22T01:01:03.349975+00:00",
-   "flipped_at": "2026-11-22T08:50:53+00:00",
-   "flipped_by": "watch",
-   "gate": {
-    "action": "SKIP",
-    "action_reasons": [
-     "liquidity $28K < $30K",
-     "crash guard: price 53% of its 24h high (r10.7.3 SKIP)"
-    ],
-    "block": true,
-    "flags": "",
-    "gate_version": "r10.7.3-2026-11-07",
-    "hard_block": false,
-    "prior_kills": 0,
-    "reasons": [
-     "action SKIP (r10.6): liquidity $28K < $30K; crash guard: price 53% of its 24h high (r10.7.3 SKIP)"
-    ],
-    "tags": [],
-    "trader_note": "",
-    "trader_tier": null,
-    "tt_checked": true,
-    "tt_line": "Top traders (15, last ~5h): 2 fresh <7d, 0 share a non-CEX funder, 11 CEX-funded, 6 still holding, 9 sold out \u00b7 tier: none"
-   },
-   "label": "OK",
-   "last_check": "2026-11-22T08:50:53+00:00",
-   "liq": 27883.56,
-   "liq_at_flip": 27883.56,
-   "mint": "SPHFHU7sz2EZQYqyxMrZjgFdiYSCXJxRBE4giAjpump",
-   "pass_ts": "2026-11-22T10:49:31.580157+00:00",
-   "reasons": [
-    "holding higher low (15% below high)",
-    "15m higher low held (+3% over prior low)",
-    "5m higher low held (+3% over prior low)"
-   ],
-   "status": "suppressed",
-   "suppressed_at": "2026-11-22T08:50:53+00:00",
-   "suppressed_reasons": [
-    "action SKIP (r10.6): liquidity $28K < $30K; crash guard: price 53% of its 24h high (r10.7.3 SKIP)"
-   ],
-   "symbol": "shep"
   }
  },
- "updated": "2026-11-29T09:27:43+00:00",
+ "updated": "2026-11-29T18:18:56+00:00",
  "window_h": 24
 }
