@@ -86,18 +86,20 @@
    "symbol": "chego"
   },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
-   "checks": 1,
-   "fdv": 195007,
+   "checks": 2,
+   "fdv": 261250,
    "first_label": "WAIT",
    "first_wait": "2026-11-28T22:13:33.888411+00:00",
    "label": "WAIT",
-   "last_check": "2026-11-29T01:40:20+00:00",
-   "liq": 62496.31,
+   "last_check": "2026-11-29T09:27:43+00:00",
+   "liq": 72434.82,
    "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
    "pass_ts": "2026-11-28T22:13:33.888411+00:00",
    "reasons": [
-    "15m: still making lower lows",
-    "5m: no confirmed higher low yet"
+    "holding higher low (39% below high)",
+    "15m higher low held (+6% over prior low)",
+    "5m higher low held (+6% over prior low)",
+    "crash guard: 61% of 24h high (r10.7.3)"
    ],
    "status": "watching",
    "symbol": "STEADY"
@@ -347,6 +349,6 @@
    "symbol": "shep"
   }
  },
- "updated": "2026-11-29T01:40:20+00:00",
+ "updated": "2026-11-29T09:27:43+00:00",
  "window_h": 24
 }
