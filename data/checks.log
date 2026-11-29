@@ -5192,3 +5192,18 @@
 2026-11-28T22:13:54+00:00 | KILL  | 4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy | high risk score (raw=17186, norm=58); LP locked only 0.0%; danger: Large Amount of LP Unlocked; danger: Single holder ownership; warn: High holder concentration; warn: Low amount of LP Providers; top10 non-LP holders 52.1% > 30.0%; single holder 46.7% > 10.0%; creator still holds 46.657%; on-chain top10 52.1% > 30.0%; on-chain single holder 46.7% > 10.0%
 2026-11-28T22:13:55+00:00 | KILL  | 2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump | lopsided h24 buys/sells 11805/1908
 2026-11-28T22:13:56+00:00 | KILL  | Ao7cZMwewQkqAHU2n3UKfT7zqdruWk1epBbm86RRetZi | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers; lopsided h24 buys/sells 32029/14132
+2026-11-29T11:35:26+00:00 | PASS  | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | clean
+2026-11-29T11:35:27+00:00 | KILL  | Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw | bundlers: same-slot buyer groups hold 32.0% >= 20.0%
+2026-11-29T11:35:28+00:00 | KILL  | BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump | on-chain single holder 10.3% > 10.0%
+2026-11-29T11:35:29+00:00 | PASS  | 5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump | clean
+2026-11-29T11:35:30+00:00 | KILL  | 38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump | dead pump: -78% from ATH, lower lows
+2026-11-29T11:35:31+00:00 | PASS  | FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat | clean
+2026-11-29T11:35:31+00:00 | KILL  | ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump | missing data: on-chain holder owners
+2026-11-29T11:35:32+00:00 | KILL  | fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump | missing data: on-chain holders
+2026-11-29T11:35:33+00:00 | KILL  | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod | on-chain token2022: transfer fee 1.0%; on-chain top10 34.0% > 30.0%
+2026-11-29T11:35:34+00:00 | KILL  | 6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ | on-chain top10 33.7% > 30.0%
+2026-11-29T11:35:35+00:00 | KILL  | AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend | on-chain token2022: transfer fee 1.0%; on-chain top10 31.4% > 30.0%; on-chain single holder 20.2% > 10.0%
+2026-11-29T11:35:36+00:00 | KILL  | 38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump | lopsided h24 buys/sells 1044/517 (ratio 0.50, pair 9.6h old; r8 warn band, r10.6 KILL)
+2026-11-29T11:35:37+00:00 | KILL  | FVRnDCWuYDABm6uLpDvCP1kxtC2jxUWKCc6vdQAWpump | on-chain top10 80.2% > 30.0%; on-chain single holder 65.7% > 10.0%
+2026-11-29T11:35:37+00:00 | KILL  | 8TCPCJz9teY3GysvzyzABKyxqopaNVoYrvmoUQGrUov6 | lopsided h24 buys/sells 14771/6201
+2026-11-29T11:35:38+00:00 | KILL  | DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump | on-chain single holder 10.3% > 10.0%
