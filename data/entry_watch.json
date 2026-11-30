@@ -3,12 +3,12 @@
  "tokens": {
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": {
    "checks": 0,
-   "fdv": 1677,
+   "fdv": 1546,
    "first_label": "WAIT",
    "first_wait": "2026-11-29T11:35:29.395980+00:00",
    "label": null,
-   "last_check": "2026-11-30T00:48:39+00:00",
-   "liq": 1850.58,
+   "last_check": "2026-11-30T10:37:16+00:00",
+   "liq": 1727.92,
    "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
    "pass_ts": "2026-11-29T11:35:29.395980+00:00",
    "reasons": [
@@ -247,13 +247,13 @@
    "symbol": "hacked"
   },
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
-   "checks": 2,
-   "fdv": 421918,
+   "checks": 3,
+   "fdv": 425143,
    "first_label": "WAIT",
    "first_wait": "2026-11-29T11:35:31.098446+00:00",
    "label": "WAIT",
-   "last_check": "2026-11-30T00:48:39+00:00",
-   "liq": 112980.28,
+   "last_check": "2026-11-30T10:37:16+00:00",
+   "liq": 113388.14,
    "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
    "pass_ts": "2026-11-29T11:35:31.098446+00:00",
    "reasons": [
@@ -363,6 +363,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-11-30T00:48:39+00:00",
+ "updated": "2026-11-30T10:37:16+00:00",
  "window_h": 24
 }
