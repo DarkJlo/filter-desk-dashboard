@@ -34,6 +34,9 @@ jobs:
           path: data/*cache*.json
           key: fd-cache-${{ github.run_id }}
           restore-keys: fd-cache-
+      - name: Record PASS mints before scan
+        run: |
+          python3 -c "import json;print('\n'.join(sorted({d['mint'] for d in map(json.loads,open('data/checks_log.jsonl')) if d.get('verdict')=='PASS'})))" > /tmp/pass_before.txt 2>/dev/null || touch /tmp/pass_before.txt
       - name: Run scanner
         env:
           HELIUS_API_KEY: ${{ secrets.HELIUS_API_KEY }}
@@ -61,3 +64,23 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Wake Filter Desk alert routine
+        # Event-based alert (Dec 1 2026): POST to the Grok Bot routine webhook only when this scan logged
+        # a new PASS mint, or when the scan failed. Nothing is sent on a clean scan with no new PASS.
+        if: ${{ always() }}
+        env:
+          HOOK_URL: ${{ secrets.FD_ROUTINE_WEBHOOK_URL }}
+          HOOK_SECRET: ${{ secrets.FD_ROUTINE_WEBHOOK_SECRET }}
+          JOB_STATUS: ${{ job.status }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          [ -n "$HOOK_URL" ] || { echo "no webhook configured"; exit 0; }
+          if [ "$JOB_STATUS" != "success" ]; then
+            body="{\"event\":\"scan_failed\",\"run_id\":\"$RUN_ID\"}"
+          else
+            python3 -c "import json;print('\n'.join(sorted({d['mint'] for d in map(json.loads,open('data/checks_log.jsonl')) if d.get('verdict')=='PASS'})))" > /tmp/pass_after.txt 2>/dev/null || touch /tmp/pass_after.txt
+            new=$(comm -13 /tmp/pass_before.txt /tmp/pass_after.txt | tr '\n' ' ' | sed 's/ *$//')
+            [ -n "$new" ] || { echo "no new PASS, not waking routine"; exit 0; }
+            body="{\"event\":\"new_pass\",\"run_id\":\"$RUN_ID\",\"mints\":\"$new\"}"
+          fi
+          curl -sS -m 20 -X POST "$HOOK_URL" -H "Authorization: Bearer $HOOK_SECRET" -H "Content-Type: application/json" -d "$body" -o /dev/null -w "webhook HTTP %{http_code}\n" || true
