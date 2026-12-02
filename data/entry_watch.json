@@ -217,24 +217,6 @@
    "status": "expired",
    "symbol": "CEO"
   },
-  "GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6": {
-   "checks": 2,
-   "expired_at": "2026-11-26T00:40:57+00:00",
-   "fdv": 141703,
-   "first_label": "WAIT",
-   "first_wait": "2026-11-24T23:55:12.172842+00:00",
-   "label": "WAIT",
-   "last_check": "2026-11-25T16:06:41+00:00",
-   "liq": 26671.45,
-   "mint": "GqMg4TRt5U5HRK6oeZYwCF1Jz7Ym9MSzWSoFCtFsbzf6",
-   "pass_ts": "2026-11-24T23:55:12.172842+00:00",
-   "reasons": [
-    "15m: still making lower lows (new low in the last candles)",
-    "5m: still making lower lows (new low in the last candles)"
-   ],
-   "status": "expired",
-   "symbol": "SHHFT"
-  },
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": {
    "checks": 4,
    "expired_at": "2026-11-25T05:40:47+00:00",
@@ -282,6 +264,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-01T12:15:48+00:00",
+ "updated": "2026-12-02T11:19:30+00:00",
  "window_h": 24
 }
