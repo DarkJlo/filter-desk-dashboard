@@ -181,6 +181,23 @@
    ],
    "symbol": "hacked"
   },
+  "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
+   "checks": 1,
+   "fdv": 46465,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-03T17:07:52.133761+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-04T08:41:21+00:00",
+   "liq": 14025.23,
+   "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
+   "pass_ts": "2026-12-03T17:07:52.133761+00:00",
+   "reasons": [
+    "15m: still making lower lows (new low in the last candles)",
+    "5m: still making lower lows"
+   ],
+   "status": "watching",
+   "symbol": "QI"
+  },
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
    "checks": 3,
    "expired_at": "2026-11-30T23:43:04+00:00",
@@ -246,6 +263,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-03T13:51:40+00:00",
+ "updated": "2026-12-04T08:41:21+00:00",
  "window_h": 24
 }
