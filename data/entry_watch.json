@@ -18,24 +18,6 @@
    "status": "expired",
    "symbol": "MemeGuys"
   },
-  "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": {
-   "checks": 2,
-   "expired_at": "2026-11-28T12:23:43+00:00",
-   "fdv": 57641,
-   "first_label": "WAIT",
-   "first_wait": "2026-11-27T11:52:52.060444+00:00",
-   "label": "WAIT",
-   "last_check": "2026-11-28T02:57:32+00:00",
-   "liq": 17119.65,
-   "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-   "pass_ts": "2026-11-27T11:52:52.060444+00:00",
-   "reasons": [
-    "15m: still making lower lows",
-    "5m: no confirmed higher low yet"
-   ],
-   "status": "expired",
-   "symbol": "wizardcat"
-  },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "checks": 2,
    "fdv": 261250,
@@ -119,7 +101,7 @@
    "liq": 27360.18,
    "liq_at_flip": 27360.18,
    "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-   "pass_ts": "2026-11-27T23:18:20.665727+00:00",
+   "pass_ts": "2026-12-04T10:38:49.449582+00:00",
    "reasons": [
     "holding higher low (27% below high)",
     "15m higher low held (+26% over prior low)",
@@ -183,6 +165,7 @@
   },
   "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
    "checks": 1,
+   "expired_at": "2026-12-04T17:26:58+00:00",
    "fdv": 46465,
    "first_label": "WAIT",
    "first_wait": "2026-12-03T17:07:52.133761+00:00",
@@ -195,7 +178,7 @@
     "15m: still making lower lows (new low in the last candles)",
     "5m: still making lower lows"
    ],
-   "status": "watching",
+   "status": "expired",
    "symbol": "QI"
   },
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
@@ -263,6 +246,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-04T08:41:21+00:00",
+ "updated": "2026-12-04T17:26:58+00:00",
  "window_h": 24
 }
