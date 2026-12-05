@@ -19,19 +19,53 @@
    "symbol": "MemeGuys"
   },
   "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump": {
-   "checks": 1,
-   "fdv": 45245,
+   "checks": 2,
+   "fdv": 65923,
+   "fdv_at_check": 61939,
+   "fdv_at_flip": 65923,
    "first_label": "WAIT",
    "first_wait": "2026-12-04T22:28:32.256651+00:00",
-   "label": "WAIT",
-   "last_check": "2026-12-05T00:12:27+00:00",
-   "liq": 12789.02,
+   "flipped_at": "2026-12-05T08:28:15+00:00",
+   "flipped_by": "watch",
+   "gate": {
+    "action": "SKIP",
+    "action_reasons": [
+     "liquidity $16K < $30K"
+    ],
+    "block": true,
+    "flags": "bundle, bundled_launch, bundler",
+    "gate_version": "r10.7.3-2026-11-07",
+    "hard_block": false,
+    "prior_kills": 0,
+    "reasons": [
+     "action SKIP (r10.6): liquidity $16K < $30K"
+    ],
+    "tags": [
+     "bundle",
+     "bundled_launch",
+     "bundler"
+    ],
+    "trader_note": "",
+    "trader_tier": null,
+    "tt_checked": true,
+    "tt_line": "Top traders (15, last ~19h): 2 fresh <7d, 0 share a non-CEX funder, 8 CEX-funded, 2 still holding, 13 sold out \u00b7 tier: none"
+   },
+   "label": "OK",
+   "last_check": "2026-12-05T08:28:15+00:00",
+   "liq": 15781.46,
+   "liq_at_flip": 15781.46,
    "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
    "pass_ts": "2026-12-04T22:28:32.256651+00:00",
    "reasons": [
-    "15m: still making lower lows"
+    "holding higher low (30% below high)",
+    "15m higher low held (+19% over prior low)",
+    "5m higher low held (+19% over prior low)"
    ],
-   "status": "watching",
+   "status": "suppressed",
+   "suppressed_at": "2026-12-05T08:28:15+00:00",
+   "suppressed_reasons": [
+    "action SKIP (r10.6): liquidity $16K < $30K"
+   ],
    "symbol": "WUDOLPH"
   },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
@@ -262,6 +296,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-05T00:12:27+00:00",
+ "updated": "2026-12-05T08:28:15+00:00",
  "window_h": 24
 }
