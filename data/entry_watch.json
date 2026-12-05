@@ -18,6 +18,22 @@
    "status": "expired",
    "symbol": "MemeGuys"
   },
+  "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump": {
+   "checks": 1,
+   "fdv": 45245,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-04T22:28:32.256651+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-05T00:12:27+00:00",
+   "liq": 12789.02,
+   "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+   "pass_ts": "2026-12-04T22:28:32.256651+00:00",
+   "reasons": [
+    "15m: still making lower lows"
+   ],
+   "status": "watching",
+   "symbol": "WUDOLPH"
+  },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "checks": 2,
    "fdv": 261250,
@@ -246,6 +262,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-04T17:26:58+00:00",
+ "updated": "2026-12-05T00:12:27+00:00",
  "window_h": 24
 }
