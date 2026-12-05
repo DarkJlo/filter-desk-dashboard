@@ -164,55 +164,6 @@
    ],
    "symbol": "PumpMas"
   },
-  "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": {
-   "checks": 1,
-   "fdv": 68550,
-   "fdv_at_check": 48587,
-   "fdv_at_flip": 68550,
-   "first_label": "WAIT",
-   "first_wait": "2026-11-27T11:53:01.980930+00:00",
-   "flipped_at": "2026-11-27T20:19:02+00:00",
-   "flipped_by": "watch",
-   "gate": {
-    "action": "SKIP",
-    "action_reasons": [
-     "liquidity $19K < $30K"
-    ],
-    "block": true,
-    "flags": "bundle, bundled_launch",
-    "gate_version": "r10.7.3-2026-11-07",
-    "hard_block": false,
-    "prior_kills": 0,
-    "reasons": [
-     "action SKIP (r10.6): liquidity $19K < $30K"
-    ],
-    "tags": [
-     "bundle",
-     "bundled_launch"
-    ],
-    "trader_note": "",
-    "trader_tier": null,
-    "tt_checked": true,
-    "tt_line": "Top traders (15, last ~24h): 1 fresh <7d, 0 share a non-CEX funder, 8 CEX-funded, 3 still holding, 12 sold out \u00b7 tier: none"
-   },
-   "label": "OK",
-   "last_check": "2026-11-27T20:19:02+00:00",
-   "liq": 18604.81,
-   "liq_at_flip": 18604.81,
-   "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-   "pass_ts": "2026-11-28T11:28:37.655880+00:00",
-   "reasons": [
-    "holding higher low (41% below high)",
-    "15m higher low held (+1% over prior low)",
-    "5m higher low held (+5% over prior low)"
-   ],
-   "status": "suppressed",
-   "suppressed_at": "2026-11-27T20:19:02+00:00",
-   "suppressed_reasons": [
-    "action SKIP (r10.6): liquidity $19K < $30K"
-   ],
-   "symbol": "hacked"
-  },
   "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
    "checks": 1,
    "expired_at": "2026-12-04T17:26:58+00:00",
@@ -296,6 +247,6 @@
    "symbol": "BRUH"
   }
  },
- "updated": "2026-12-05T08:28:15+00:00",
+ "updated": "2026-12-05T17:30:23+00:00",
  "window_h": 24
 }
