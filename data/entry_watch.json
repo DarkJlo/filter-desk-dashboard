@@ -100,25 +100,23 @@
    ],
    "symbol": "PumpMas"
   },
-  "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m": {
-   "checks": 1,
-   "expired_at": "2026-12-04T17:26:58+00:00",
-   "fdv": 46465,
+  "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
+   "checks": 0,
+   "fdv": 1557,
    "first_label": "WAIT",
-   "first_wait": "2026-12-03T17:07:52.133761+00:00",
-   "label": "WAIT",
-   "last_check": "2026-12-04T08:41:21+00:00",
-   "liq": 14025.23,
-   "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
-   "pass_ts": "2026-12-03T17:07:52.133761+00:00",
+   "first_wait": "2026-12-10T09:18:05.413205+00:00",
+   "label": null,
+   "last_check": "2026-12-11T00:42:18+00:00",
+   "liq": 1793.53,
+   "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+   "pass_ts": "2026-12-10T09:18:05.413205+00:00",
    "reasons": [
-    "15m: still making lower lows (new low in the last candles)",
-    "5m: still making lower lows"
+    "liquidity $2K < $10K; entry check skipped"
    ],
-   "status": "expired",
-   "symbol": "QI"
+   "status": "low_liq",
+   "symbol": "CLAWDE"
   }
  },
- "updated": "2026-12-10T07:07:26+00:00",
+ "updated": "2026-12-11T00:42:18+00:00",
  "window_h": 24
 }
