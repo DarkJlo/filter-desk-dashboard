@@ -102,6 +102,7 @@
   },
   "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
    "checks": 0,
+   "expired_at": "2026-12-11T15:49:28+00:00",
    "fdv": 1557,
    "first_label": "WAIT",
    "first_wait": "2026-12-10T09:18:05.413205+00:00",
@@ -113,10 +114,10 @@
    "reasons": [
     "liquidity $2K < $10K; entry check skipped"
    ],
-   "status": "low_liq",
+   "status": "expired",
    "symbol": "CLAWDE"
   }
  },
- "updated": "2026-12-11T00:42:18+00:00",
+ "updated": "2026-12-11T15:49:28+00:00",
  "window_h": 24
 }
