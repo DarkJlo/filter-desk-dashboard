@@ -51,18 +51,18 @@
    "symbol": "PumpMas"
   },
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
-   "checks": 1,
-   "fdv": 120355,
+   "checks": 2,
+   "fdv": 46500,
    "first_label": "WAIT",
    "first_wait": "2026-12-12T07:31:21.575818+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-12T08:27:31+00:00",
-   "liq": 23652.84,
+   "last_check": "2026-12-13T00:34:31+00:00",
+   "liq": 14495.57,
    "mint": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
    "pass_ts": "2026-12-12T07:31:21.575818+00:00",
    "reasons": [
     "15m: still making lower lows",
-    "5m: still making lower lows (new low in the last candles)"
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "MERKLE"
@@ -85,6 +85,6 @@
    "symbol": "CLAWDE"
   }
  },
- "updated": "2026-12-12T08:27:31+00:00",
+ "updated": "2026-12-13T00:34:31+00:00",
  "window_h": 24
 }
