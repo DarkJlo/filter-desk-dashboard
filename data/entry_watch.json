@@ -52,6 +52,7 @@
   },
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "checks": 2,
+   "expired_at": "2026-12-13T13:54:28+00:00",
    "fdv": 46500,
    "first_label": "WAIT",
    "first_wait": "2026-12-12T07:31:21.575818+00:00",
@@ -64,7 +65,7 @@
     "15m: still making lower lows",
     "5m: still making lower lows"
    ],
-   "status": "watching",
+   "status": "expired",
    "symbol": "MERKLE"
   },
   "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
@@ -85,6 +86,6 @@
    "symbol": "CLAWDE"
   }
  },
- "updated": "2026-12-13T00:34:31+00:00",
+ "updated": "2026-12-13T13:54:28+00:00",
  "window_h": 24
 }
