@@ -84,8 +84,27 @@
    ],
    "status": "expired",
    "symbol": "CLAWDE"
+  },
+  "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
+   "checks": 1,
+   "fdv": 179864,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-14T05:35:36.147430+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-14T23:28:52+00:00",
+   "liq": 28016.22,
+   "mint": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+   "pass_ts": "2026-12-14T05:35:36.147430+00:00",
+   "reasons": [
+    "holding higher low (76% below high)",
+    "15m higher low held (+3% over prior low)",
+    "5m higher low held (+2% over prior low)",
+    "crash guard: 49% of 24h high (r10.7.3)"
+   ],
+   "status": "watching",
+   "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-14T05:19:36+00:00",
+ "updated": "2026-12-14T23:28:52+00:00",
  "window_h": 24
 }
