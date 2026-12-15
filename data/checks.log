@@ -5886,3 +5886,39 @@
 2026-12-14T05:35:45+00:00 | KILL  | 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump | LP locked only 49.0%; warn: Low amount of LP Providers; lopsided h24 buys/sells 1216/574
 2026-12-14T05:35:46+00:00 | KILL  | 4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump | warn: High holder correlation; graph-detected insiders: 49; insider networks detected; creator still holds 0.097%; lopsided h24 buys/sells 13698/2237
 2026-12-14T05:35:47+00:00 | KILL  | Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr | lopsided h24 buys/sells 179/70 (ratio 0.39, pair 12.5h old; r8 warn band, r10.6 KILL)
+2026-12-15T11:54:00+00:00 | KILL  | 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump | graph-detected insiders: 1658; insider networks detected; creator still holds 0.027%
+2026-12-15T11:54:01+00:00 | KILL  | r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump | graph-detected insiders: 7; insider networks detected
+2026-12-15T11:54:02+00:00 | KILL  | Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump | graph-detected insiders: 184; insider networks detected
+2026-12-15T11:54:03+00:00 | KILL  | 2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH | graph-detected insiders: 490; insider networks detected
+2026-12-15T11:54:03+00:00 | KILL  | BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump | graph-detected insiders: 7; insider networks detected; creator still holds 0.562%
+2026-12-15T11:54:04+00:00 | KILL  | AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump | graph-detected insiders: 26; insider networks detected
+2026-12-15T11:54:05+00:00 | KILL  | 5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump | graph-detected insiders: 9; insider networks detected
+2026-12-15T11:54:06+00:00 | KILL  | 9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump | bundlers: same-slot buyer groups hold 51.7% >= 20.0%
+2026-12-15T11:54:07+00:00 | KILL  | jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY | creator still holds 2.568%
+2026-12-15T11:54:08+00:00 | KILL  | 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump | graph-detected insiders: 437; insider networks detected
+2026-12-15T11:54:08+00:00 | KILL  | 3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump | graph-detected insiders: 14; insider networks detected; lopsided h24 buys/sells 16472/6302 (ratio 0.38, pair 45.0h old; r8 warn band, r10.6 KILL)
+2026-12-15T11:54:09+00:00 | KILL  | dhPA9FijgshuK7aG7VrgwY2qCxmxkxSvy2FUe2Wpump | high risk score (raw=12901, norm=54); warn: High market cap per holder; warn: High holder correlation; creator still holds 0.000%; FDV/liq 872 > 50
+2026-12-15T11:54:10+00:00 | KILL  | 218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS | graph-detected insiders: 21; insider networks detected
+2026-12-15T11:54:11+00:00 | KILL  | HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ | top10 non-LP holders 31.6% > 30.0%; creator still holds 0.530%; on-chain top10 31.6% > 30.0%
+2026-12-15T11:54:12+00:00 | KILL  | 7HaEjhEbuwvtFmXMQCPAFzUDztnGkRkA3GLpapTYf2Ti | graph-detected insiders: 9; insider networks detected
+2026-12-15T11:54:13+00:00 | KILL  | 5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH | graph-detected insiders: 87; insider networks detected
+2026-12-15T11:54:13+00:00 | KILL  | DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump | top10 non-LP holders 34.3% > 30.0%; single holder 12.3% > 10.0%; graph-detected insiders: 11; insider networks detected; on-chain top10 34.3% > 30.0%; on-chain single holder 12.3% > 10.0%
+2026-12-15T11:54:14+00:00 | KILL  | GTiQhYNqHFobjF28Mi1R4s7uUZ16icbe2uar9UReGpwU | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers
+2026-12-15T11:54:15+00:00 | KILL  | 4DDAQRPHWp2bDKzKT2uUZuesVyshCx3nE89ow6N6wJkm | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers
+2026-12-15T11:54:16+00:00 | KILL  | DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump | warn: Low amount of LP Providers
+2026-12-15T11:54:17+00:00 | KILL  | ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump | top10 non-LP holders 33.2% > 30.0%; graph-detected insiders: 5; insider networks detected; creator still holds 4.211%; on-chain top10 33.2% > 30.0%
+2026-12-15T11:54:18+00:00 | KILL  | 7rBnpL5RwqKp1HFMwwMQHQsdmyeKrJVLzaYGqSNypump | top10 non-LP holders 33.1% > 30.0%; graph-detected insiders: 5; insider networks detected; on-chain top10 33.1% > 30.0%
+2026-12-15T11:54:18+00:00 | KILL  | DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump | graph-detected insiders: 143; insider networks detected
+2026-12-15T11:54:19+00:00 | KILL  | 9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump | graph-detected insiders: 2214; insider networks detected
+2026-12-15T11:54:20+00:00 | KILL  | Dr9qB4FTrwf5WZQJeZaqMarTaZooXM4wPkewymzwVQrM | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers
+2026-12-15T11:54:21+00:00 | KILL  | 2dv81bnjdn4YDH1bat3d4aCPrreJarM1HejpbN8kaSTs | high risk score (raw=11400, norm=52); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: Low amount of LP Providers
+2026-12-15T11:54:22+00:00 | KILL  | 63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump | graph-detected insiders: 11; insider networks detected
+2026-12-15T11:54:23+00:00 | KILL  | Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH | graph-detected insiders: 79; insider networks detected
+2026-12-15T11:54:23+00:00 | KILL  | F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump | graph-detected insiders: 51; insider networks detected; creator still holds 1.095%
+2026-12-15T11:54:24+00:00 | KILL  | 61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4 | token2022: transfer fee 3.0%; lopsided h24 buys/sells 16289/5773; on-chain token2022: transfer fee 3.0%
+2026-12-15T11:54:25+00:00 | KILL  | EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid | top10 non-LP holders 61.0% > 30.0%; single holder 49.8% > 10.0%; graph-detected insiders: 8; insider networks detected; creator still holds 0.253%; on-chain top10 61.4% > 30.0%; on-chain single holder 49.8% > 10.0%
+2026-12-15T11:54:26+00:00 | KILL  | BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i | high risk score (raw=139559, norm=82); LP locked only 0.0%; danger: Mint Authority still enabled; danger: Permanent Control Enabled; danger: Freeze Authority still enabled; danger: Large Amount of LP Unlocked; danger: Low Liquidity; warn: Low amount of LP Providers; mint authority not null; freeze authority not null; graph-detected insiders: 8; insider networks detected; token2022: permanent delegate; on-chain: mint authority not null; on-chain: freeze authority not null; on-chain token2022: permanent delegate; on-chain top10 34.4% > 30.0%; holder data mismatch (rugcheck 84.1% vs on-chain 34.4%)
+2026-12-15T11:54:27+00:00 | KILL  | wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump | warn: High holder correlation; creator still holds 0.004%; lopsided h24 buys/sells 128449/26879; FDV/liq 107 > 50
+2026-12-15T11:54:28+00:00 | KILL  | Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump | high risk score (raw=13757, norm=55); LP locked only 0.0%; danger: Large Amount of LP Unlocked; danger: Low Liquidity; top10 non-LP holders 36.9% > 30.0%; single holder 10.1% > 10.0%; graph-detected insiders: 78; insider networks detected
+2026-12-15T11:54:28+00:00 | KILL  | 6AED7yDEJt7jkp9zdb2K8GeiJEj1UtodET3y9myhSG7w | high risk score (raw=24500, norm=62); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: High market cap per holder; danger: Low Liquidity; warn: Low amount of LP Providers; lopsided h24 buys/sells 120/38
+2026-12-15T11:54:29+00:00 | KILL  | 3D7zDBqcnLMRoYVcdQi7gGmj4khk8Dj8Sy6Bo3u1WKuf | high risk score (raw=26641, norm=64); LP locked only 0.0%; danger: Large Amount of LP Unlocked; warn: High market cap per holder; danger: Low Liquidity; warn: High holder correlation; warn: Low amount of LP Providers; lopsided h24 buys/sells 227/36
