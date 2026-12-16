@@ -36,6 +36,23 @@
    "status": "expired",
    "symbol": "CLAWDE"
   },
+  "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
+   "checks": 1,
+   "fdv": 405029,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-16T07:24:05.000169+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-16T08:09:44+00:00",
+   "liq": 42873.95,
+   "mint": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+   "pass_ts": "2026-12-16T07:24:05.000169+00:00",
+   "reasons": [
+    "15m: still making lower lows",
+    "5m: still making lower lows"
+   ],
+   "status": "watching",
+   "symbol": "UNCLEMILO"
+  },
   "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
    "checks": 1,
    "expired_at": "2026-12-15T17:03:23+00:00",
@@ -57,6 +74,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-15T17:03:23+00:00",
+ "updated": "2026-12-16T08:09:44+00:00",
  "window_h": 24
 }
