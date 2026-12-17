@@ -38,6 +38,7 @@
   },
   "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
    "checks": 3,
+   "expired_at": "2026-12-17T07:46:23+00:00",
    "fdv": 223656,
    "first_label": "WAIT",
    "first_wait": "2026-12-16T07:24:05.000169+00:00",
@@ -52,7 +53,7 @@
     "5m higher low held (+8% over prior low)",
     "crash guard: 38% of 24h high (r10.7.3)"
    ],
-   "status": "watching",
+   "status": "expired",
    "symbol": "UNCLEMILO"
   },
   "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
@@ -76,6 +77,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-17T01:05:20+00:00",
+ "updated": "2026-12-17T07:46:23+00:00",
  "window_h": 24
 }
