@@ -19,23 +19,6 @@
    "status": "expired",
    "symbol": "MERKLE"
   },
-  "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
-   "checks": 0,
-   "expired_at": "2026-12-11T15:49:28+00:00",
-   "fdv": 1557,
-   "first_label": "WAIT",
-   "first_wait": "2026-12-10T09:18:05.413205+00:00",
-   "label": null,
-   "last_check": "2026-12-11T00:42:18+00:00",
-   "liq": 1793.53,
-   "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
-   "pass_ts": "2026-12-10T09:18:05.413205+00:00",
-   "reasons": [
-    "liquidity $2K < $10K; entry check skipped"
-   ],
-   "status": "expired",
-   "symbol": "CLAWDE"
-  },
   "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
    "checks": 3,
    "expired_at": "2026-12-17T07:46:23+00:00",
@@ -77,6 +60,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-17T07:46:23+00:00",
+ "updated": "2026-12-17T14:39:21+00:00",
  "window_h": 24
 }
