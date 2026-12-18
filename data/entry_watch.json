@@ -2,20 +2,39 @@
  "min_liq": 10000,
  "tokens": {
   "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
-   "checks": 3,
-   "fdv": 90397,
+   "checks": 4,
+   "fdv": 83595,
    "first_label": "WAIT",
    "first_wait": "2026-12-17T19:36:56.385975+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-18T08:51:13+00:00",
-   "liq": 18827.38,
+   "last_check": "2026-12-18T15:57:04+00:00",
+   "liq": 18319.19,
    "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
    "pass_ts": "2026-12-18T00:15:15.718257+00:00",
+   "reasons": [
+    "holding higher low (51% below high)",
+    "15m higher low held (+12% over prior low)",
+    "5m higher low held (+17% over prior low)",
+    "crash guard: 49% of 24h high (r10.7.3)"
+   ],
+   "status": "watching",
+   "symbol": "HOS"
+  },
+  "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
+   "checks": 1,
+   "fdv": 35803,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-18T09:12:50.201970+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-18T15:57:04+00:00",
+   "liq": 12255.5,
+   "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+   "pass_ts": "2026-12-18T09:12:50.201970+00:00",
    "reasons": [
     "5m: still making lower lows"
    ],
    "status": "watching",
-   "symbol": "HOS"
+   "symbol": "ARUNIKA"
   },
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "checks": 2,
@@ -76,6 +95,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-18T08:51:13+00:00",
+ "updated": "2026-12-18T15:57:04+00:00",
  "window_h": 24
 }
