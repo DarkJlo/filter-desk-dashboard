@@ -17,21 +17,21 @@
     "5m higher low held (+17% over prior low)",
     "crash guard: 49% of 24h high (r10.7.3)"
    ],
-   "status": "watching",
+   "status": "killed",
    "symbol": "HOS"
   },
   "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
-   "checks": 1,
-   "fdv": 35803,
+   "checks": 2,
+   "fdv": 35605,
    "first_label": "WAIT",
    "first_wait": "2026-12-18T09:12:50.201970+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-18T15:57:04+00:00",
-   "liq": 12255.5,
+   "last_check": "2026-12-18T20:48:52+00:00",
+   "liq": 12366.2,
    "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
    "pass_ts": "2026-12-18T09:12:50.201970+00:00",
    "reasons": [
-    "5m: still making lower lows"
+    "5m: still making lower lows (new low in the last candles)"
    ],
    "status": "watching",
    "symbol": "ARUNIKA"
@@ -95,6 +95,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-18T15:57:04+00:00",
+ "updated": "2026-12-18T20:48:52+00:00",
  "window_h": 24
 }
