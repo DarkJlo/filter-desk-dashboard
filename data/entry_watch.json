@@ -2,18 +2,18 @@
  "min_liq": 10000,
  "tokens": {
   "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
-   "checks": 1,
-   "fdv": 138509,
+   "checks": 2,
+   "fdv": 102915,
    "first_label": "WAIT",
    "first_wait": "2026-12-17T19:36:56.385975+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-17T23:04:43+00:00",
-   "liq": 23749.55,
+   "last_check": "2026-12-18T02:45:22+00:00",
+   "liq": 20087.38,
    "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
-   "pass_ts": "2026-12-17T19:36:56.385975+00:00",
+   "pass_ts": "2026-12-18T00:15:15.718257+00:00",
    "reasons": [
     "15m: still making lower lows",
-    "5m: broke below its latest higher low"
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "HOS"
@@ -77,6 +77,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-17T23:04:43+00:00",
+ "updated": "2026-12-18T02:45:22+00:00",
  "window_h": 24
 }
