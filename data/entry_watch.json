@@ -21,17 +21,18 @@
    "symbol": "HOS"
   },
   "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
-   "checks": 2,
-   "fdv": 35605,
+   "checks": 3,
+   "fdv": 36964,
    "first_label": "WAIT",
    "first_wait": "2026-12-18T09:12:50.201970+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-18T20:48:52+00:00",
-   "liq": 12366.2,
+   "last_check": "2026-12-19T00:54:03+00:00",
+   "liq": 12791.81,
    "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
    "pass_ts": "2026-12-18T09:12:50.201970+00:00",
    "reasons": [
-    "5m: still making lower lows (new low in the last candles)"
+    "15m: still making lower lows",
+    "5m: no confirmed higher low yet"
    ],
    "status": "watching",
    "symbol": "ARUNIKA"
@@ -95,6 +96,6 @@
    "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-18T20:48:52+00:00",
+ "updated": "2026-12-19T00:54:03+00:00",
  "window_h": 24
 }
