@@ -19,6 +19,21 @@ def load():
         rows.append(e)
     return rows
 
+def load_archive():
+    """2026-12-20: rows moved out of checks_log.jsonl by scanner/archive_checks.py (data/archive/*.jsonl).
+    Missing archive dir = nothing archived, so old behavior is unchanged."""
+    rows = []
+    adir = os.path.join(D, "archive")
+    if not os.path.isdir(adir): return rows
+    for fn in sorted(os.listdir(adir)):
+        if not (fn.startswith("checks_log") and fn.endswith(".jsonl")): continue
+        for line in open(os.path.join(adir, fn)):
+            try: e = json.loads(line)
+            except Exception: continue
+            if e.get("verdict") not in ("PASS", "KILL", "ERROR"): continue
+            rows.append(e)
+    return rows
+
 NAMES = os.path.join(D, "names.json")
 def find_name(e):
     def walk(o):
@@ -226,10 +241,18 @@ def src_html(r, m):
 def load_all():
     """Every log entry incl. sub-tool runs (BUNDLERS/TRACE/BUNDLE) grouped by mint, oldest first."""
     by = {}
-    for line in open(os.path.join(D, "checks_log.jsonl")):
+    lines = []
+    adir = os.path.join(D, "archive")   # 2026-12-20: include rows archived by scanner/archive_checks.py
+    if os.path.isdir(adir):
+        for fn in sorted(os.listdir(adir)):
+            if fn.startswith("checks_log") and fn.endswith(".jsonl"):
+                lines += open(os.path.join(adir, fn)).readlines()
+    lines += open(os.path.join(D, "checks_log.jsonl")).readlines()
+    for line in lines:
         try: e = json.loads(line)
         except Exception: continue
         by.setdefault(e.get("mint"), []).append(e)
+    for m in by: by[m].sort(key=lambda e: e.get("timestamp") or "")
     return by
 
 LOPSIDED_SOFT_MIN_AGE_H, LOPSIDED_SOFT_MIN_RATIO = 4.0, 0.38   # mirror of filter_desk r8 gate
@@ -328,7 +351,8 @@ def outcomes_html(OC):
             f'<tbody>{krows or "<tr><td colspan=6>None yet.</td></tr>"}</tbody></table></details>')
 
 def build():
-    rows = load()
+    rows = load() + load_archive()
+    rows.sort(key=lambda r: r.get("timestamp") or "")
     try: OC = json.load(open(os.path.join(D, "outcomes.json")))
     except Exception: OC = {"tokens": {}, "summary": {}}
     kills = sum(r["verdict"] == "KILL" for r in rows); passes = sum(r["verdict"] == "PASS" for r in rows)

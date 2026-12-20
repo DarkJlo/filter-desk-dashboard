@@ -43,18 +43,29 @@ jobs:
           FD_NO_PUSH: "1"
           MODE: ${{ inputs.mode || 'scan-all' }}
           N: ${{ inputs.N || '40' }}
+        shell: bash
         run: |
+          set -o pipefail   # 2026-12-20: a crashing scanner must fail the step (was hidden by the pipe)
           case "$N" in ''|*[!0-9]*) echo "N must be a number"; exit 1;; esac
           case "$MODE" in scan-all|bottoms) ;; *) echo "bad mode"; exit 1;; esac
           start=$(date +%s)
-          python scanner/filter_desk.py "--$MODE" "$N" 2>&1 | grep -v "fetch error" | tee scan_output.txt
+          # 2026-12-20: keep "fetch error" lines (they were silently dropped by grep -v) and report the count.
+          python scanner/filter_desk.py "--$MODE" "$N" 2>&1 | tee scan_output.txt
+          rc=$?
+          fetch_errors=$(grep -c "fetch error" scan_output.txt || true)
+          echo "Fetch errors: ${fetch_errors:-0}"
           echo "Runtime: $(( $(date +%s) - start ))s"
+          if [ "${fetch_errors:-0}" -gt 0 ]; then
+            echo "::warning title=Filter Desk fetch errors::${fetch_errors} fetch error line(s) in this scan (see log above)"
+          fi
+          exit "$rc"
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config merge.ours.driver true
           git add data index.html
+          git reset -q -- data/checks.log 2>/dev/null || true   # 2026-12-20: checks.log is no longer committed
           git diff --cached --quiet && { echo "no changes"; exit 0; }
           git commit -qm "scan (${{ inputs.mode || 'scan-all' }} ${{ inputs.N || '40' }}) via Actions"
           for i in 1 2; do

@@ -109,7 +109,46 @@ def cache_put(kind, key, v):
 
 def cache_flush():
     with _cache_lock:
-        json.dump(_tc(), open(CACHE_PATH, "w"), default=str)
+        _atomic_write_json(CACHE_PATH, _tc(), default=str)
+
+# ---------------- 2026-12-20 hardening: atomic cache writes + slim KILL log rows ----------------
+def _atomic_write_json(path, obj, **kw):
+    """Write JSON to a unique temp file in the same directory, flush + fsync, then os.replace().
+    Readers never see a half-written cache; concurrent writers never share one temp name."""
+    import tempfile
+    d = os.path.dirname(os.path.abspath(path))
+    fd_, tmp = tempfile.mkstemp(prefix=f".{os.path.basename(path)}.{os.getpid()}.", suffix=".tmp", dir=d)
+    try:
+        with os.fdopen(fd_, "w") as f:
+            json.dump(obj, f, **kw)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        try: os.remove(tmp)
+        except OSError: pass
+        raise
+
+SLIM_KILL_TOP_N = 10
+
+def _holder_summary(H):
+    """Compact stand-in for a raw holder list: counts + top-N percentages (no wallet addresses)."""
+    H = [h for h in (H or []) if isinstance(h, dict)]
+    pcts = sorted((float(h.get("pct") or 0) for h in H), reverse=True)
+    return {"count": len(H), "pct_sum": round(sum(pcts), 4),
+            "top_pcts": [round(x, 4) for x in pcts[:SLIM_KILL_TOP_N]]}
+
+def slim_kill_metrics(metrics):
+    """KILL rows only: replace the giant raw metrics.oc_holders / metrics.cluster_wallets arrays with
+    compact summaries (oc_holders_summary / cluster_wallets_summary). Every other key is kept as-is, so
+    dashboard / outcomes / backtests that read scalar KILL metrics are unaffected. Returns a new dict."""
+    m = dict(metrics or {})
+    if isinstance(m.get("oc_holders"), list):
+        m["oc_holders_summary"] = _holder_summary(m.pop("oc_holders"))
+    if isinstance(m.get("cluster_wallets"), list):
+        m["cluster_wallets_summary"] = _holder_summary(m.pop("cluster_wallets"))
+    m["slim"] = True
+    return m
 
 def cached(kind, mint, fn, M, mkey):
     """Cache a verdict function's (reasons, metric, warns) for 60 min."""
@@ -393,7 +432,7 @@ def _fc():
         except Exception: _fcache = {"funder": {}, "hub": {}}
     return _fcache
 
-def _fc_save(): json.dump(_fc(), open(TRACE_CACHE_PATH, "w"))
+def _fc_save(): _atomic_write_json(TRACE_CACHE_PATH, _fc())
 
 def first_funders(wallet):
     """Earliest incoming SOL senders for wallet (cached). None = unknown (too active / error)."""
@@ -1104,7 +1143,7 @@ def log_check(mint, verdict, reasons, metrics):
         if act == "BUY":
             ep = exit_plan(metrics.get("fdv"), rec["timestamp"])
             if ep: metrics["exit_plan"] = ep
-    rec["metrics"] = metrics
+    rec["metrics"] = slim_kill_metrics(metrics) if verdict == "KILL" else metrics   # 2026-12-20: slim KILL rows
     with open(LOG_PATH, "a") as f:
         f.write(json.dumps(rec, default=str) + "\n")
     if verdict in ("PASS", "KILL", "ERROR"):
@@ -1128,14 +1167,21 @@ GECKO_OHLCV_CACHE_TTL = 3600
 GECKO_CACHE_PATH = os.path.join(DATA_DIR, "gecko_cache.json")
 _gcache = None
 
-def gecko_get(url, cache_ttl=None):
+def _gc_load():
+    """Caller holds _cache_lock."""
     global _gcache
     if _gcache is None:
         try: _gcache = json.load(open(GECKO_CACHE_PATH))
         except Exception: _gcache = {}
-    ttl = cache_ttl if cache_ttl is not None else GECKO_OHLCV_CACHE_TTL
-    hit = _gcache.get(url)
-    if hit and time.time() - hit["t"] < ttl: return hit["j"]
+    return _gcache
+
+def gecko_get(url, cache_ttl=None):
+    global _gcache
+    with _cache_lock:
+        _gc_load()
+        ttl = cache_ttl if cache_ttl is not None else GECKO_OHLCV_CACHE_TTL
+        hit = _gcache.get(url)
+        if hit and time.time() - hit["t"] < ttl: return hit["j"]
     for t in range(5):
         wait = GECKO_DELAY - (time.time() - _last_gecko[0])
         if wait > 0: time.sleep(wait)
@@ -1144,9 +1190,12 @@ def gecko_get(url, cache_ttl=None):
             if r.status_code == 429:
                 time.sleep(6 * 2 ** t); continue   # 6, 12, 24, 48s
             r.raise_for_status(); j = r.json()
-            with _cache_lock: _gcache[url] = {"t": time.time(), "j": j}
-            _gcache = {k: v for k, v in _gcache.items() if time.time() - v["t"] < 3600}
-            json.dump(_gcache, open(GECKO_CACHE_PATH, "w"))
+            with _cache_lock:
+                _gc_load()
+                _gcache[url] = {"t": time.time(), "j": j}
+                for k in [k for k, v in _gcache.items() if time.time() - v["t"] >= 3600]: del _gcache[k]
+                try: _atomic_write_json(GECKO_CACHE_PATH, _gcache)
+                except Exception as e: print(f"  (gecko cache write failed: {type(e).__name__})")
             return j
         except Exception:
             _last_gecko[0] = time.time(); time.sleep(2 * (t + 1))
