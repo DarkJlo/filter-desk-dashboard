@@ -2,17 +2,17 @@
  "min_liq": 10000,
  "tokens": {
   "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
-   "checks": 5,
-   "fdv": 83390,
+   "checks": 6,
+   "fdv": 66177,
    "first_label": "WAIT",
    "first_wait": "2026-12-17T19:36:56.385975+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-21T06:21:10+00:00",
-   "liq": 19444.59,
+   "last_check": "2026-12-21T16:16:09+00:00",
+   "liq": 17031.59,
    "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
    "pass_ts": "2026-12-21T00:13:10.479715+00:00",
    "reasons": [
-    "15m: still making lower lows"
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "HOS"
@@ -55,6 +55,6 @@
    "symbol": "UNCLEMILO"
   }
  },
- "updated": "2026-12-21T06:21:10+00:00",
+ "updated": "2026-12-21T16:16:09+00:00",
  "window_h": 24
 }
