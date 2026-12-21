@@ -2,22 +2,19 @@
  "min_liq": 10000,
  "tokens": {
   "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
-   "checks": 4,
-   "fdv": 83595,
+   "checks": 5,
+   "fdv": 83390,
    "first_label": "WAIT",
    "first_wait": "2026-12-17T19:36:56.385975+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-18T15:57:04+00:00",
-   "liq": 18319.19,
+   "last_check": "2026-12-21T06:21:10+00:00",
+   "liq": 19444.59,
    "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
-   "pass_ts": "2026-12-18T00:15:15.718257+00:00",
+   "pass_ts": "2026-12-21T00:13:10.479715+00:00",
    "reasons": [
-    "holding higher low (51% below high)",
-    "15m higher low held (+12% over prior low)",
-    "5m higher low held (+17% over prior low)",
-    "crash guard: 49% of 24h high (r10.7.3)"
+    "15m: still making lower lows"
    ],
-   "status": "killed",
+   "status": "watching",
    "symbol": "HOS"
   },
   "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
@@ -56,28 +53,8 @@
    ],
    "status": "expired",
    "symbol": "UNCLEMILO"
-  },
-  "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
-   "checks": 1,
-   "expired_at": "2026-12-15T17:03:23+00:00",
-   "fdv": 179864,
-   "first_label": "WAIT",
-   "first_wait": "2026-12-14T05:35:36.147430+00:00",
-   "label": "WAIT",
-   "last_check": "2026-12-14T23:28:52+00:00",
-   "liq": 28016.22,
-   "mint": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
-   "pass_ts": "2026-12-14T05:35:36.147430+00:00",
-   "reasons": [
-    "holding higher low (76% below high)",
-    "15m higher low held (+3% over prior low)",
-    "5m higher low held (+2% over prior low)",
-    "crash guard: 49% of 24h high (r10.7.3)"
-   ],
-   "status": "expired",
-   "symbol": "LILBOO"
   }
  },
- "updated": "2026-12-20T23:51:29+00:00",
+ "updated": "2026-12-21T06:21:10+00:00",
  "window_h": 24
 }
