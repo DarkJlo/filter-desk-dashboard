@@ -2,17 +2,18 @@
  "min_liq": 10000,
  "tokens": {
   "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump": {
-   "checks": 2,
-   "fdv": 55647,
+   "checks": 3,
+   "fdv": 76144,
    "first_label": "WAIT",
    "first_wait": "2026-12-25T01:08:45.953742+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-25T09:31:23+00:00",
-   "liq": 15333.76,
+   "last_check": "2026-12-25T16:51:37+00:00",
+   "liq": 18064.23,
    "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
    "pass_ts": "2026-12-25T01:08:45.953742+00:00",
    "reasons": [
-    "15m: still making lower lows"
+    "15m: still making lower lows",
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "Kekius"
@@ -35,6 +36,6 @@
    "symbol": "HOS"
   }
  },
- "updated": "2026-12-25T09:31:23+00:00",
+ "updated": "2026-12-25T16:51:37+00:00",
  "window_h": 24
 }
