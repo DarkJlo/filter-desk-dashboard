@@ -1,6 +1,25 @@
 {
  "min_liq": 10000,
  "tokens": {
+  "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump": {
+   "checks": 1,
+   "fdv": 95801,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-25T01:08:45.953742+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-25T01:51:06+00:00",
+   "liq": 20112.83,
+   "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
+   "pass_ts": "2026-12-25T01:08:45.953742+00:00",
+   "reasons": [
+    "holding higher low (54% below high)",
+    "15m higher low held (+917% over prior low)",
+    "5m higher low held (+917% over prior low)",
+    "crash guard: 46% of 24h high (r10.7.3)"
+   ],
+   "status": "watching",
+   "symbol": "Kekius"
+  },
   "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": {
    "checks": 7,
    "expired_at": "2026-12-22T04:16:52+00:00",
@@ -36,6 +55,6 @@
    "symbol": "ARUNIKA"
   }
  },
- "updated": "2026-12-24T21:34:00+00:00",
+ "updated": "2026-12-25T01:51:06+00:00",
  "window_h": 24
 }
