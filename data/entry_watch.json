@@ -2,20 +2,17 @@
  "min_liq": 10000,
  "tokens": {
   "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump": {
-   "checks": 1,
-   "fdv": 95801,
+   "checks": 2,
+   "fdv": 55647,
    "first_label": "WAIT",
    "first_wait": "2026-12-25T01:08:45.953742+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-25T01:51:06+00:00",
-   "liq": 20112.83,
+   "last_check": "2026-12-25T09:31:23+00:00",
+   "liq": 15333.76,
    "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
    "pass_ts": "2026-12-25T01:08:45.953742+00:00",
    "reasons": [
-    "holding higher low (54% below high)",
-    "15m higher low held (+917% over prior low)",
-    "5m higher low held (+917% over prior low)",
-    "crash guard: 46% of 24h high (r10.7.3)"
+    "15m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "Kekius"
@@ -36,25 +33,8 @@
    ],
    "status": "expired",
    "symbol": "HOS"
-  },
-  "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
-   "checks": 3,
-   "expired_at": "2026-12-19T13:36:15+00:00",
-   "fdv": 1752,
-   "first_label": "WAIT",
-   "first_wait": "2026-12-18T09:12:50.201970+00:00",
-   "label": null,
-   "last_check": "2026-12-19T06:58:28+00:00",
-   "liq": 2029.11,
-   "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
-   "pass_ts": "2026-12-18T09:12:50.201970+00:00",
-   "reasons": [
-    "liquidity $2K < $10K; entry check skipped"
-   ],
-   "status": "expired",
-   "symbol": "ARUNIKA"
   }
  },
- "updated": "2026-12-25T01:51:06+00:00",
+ "updated": "2026-12-25T09:31:23+00:00",
  "window_h": 24
 }
