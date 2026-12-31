@@ -18,6 +18,23 @@
    "status": "killed",
    "symbol": "Kekius"
   },
+  "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
+   "checks": 1,
+   "fdv": 43358,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-31T10:15:34.250862+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-31T15:46:12+00:00",
+   "liq": 14607.25,
+   "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
+   "pass_ts": "2026-12-31T10:15:34.250862+00:00",
+   "reasons": [
+    "15m: still making lower lows",
+    "5m: broke below its latest higher low"
+   ],
+   "status": "watching",
+   "symbol": "PLUTO"
+  },
   "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": {
    "checks": 0,
    "expired_at": "2026-12-30T18:04:27+00:00",
@@ -36,6 +53,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2026-12-31T07:24:22+00:00",
+ "updated": "2026-12-31T15:46:12+00:00",
  "window_h": 24
 }
