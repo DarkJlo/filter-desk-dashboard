@@ -18,19 +18,36 @@
    "status": "killed",
    "symbol": "Kekius"
   },
-  "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
+  "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": {
    "checks": 1,
-   "fdv": 43358,
+   "fdv": 51435,
+   "first_label": "WAIT",
+   "first_wait": "2026-12-31T21:19:58.590242+00:00",
+   "label": "WAIT",
+   "last_check": "2026-12-31T21:34:39+00:00",
+   "liq": 14101.83,
+   "mint": "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW",
+   "pass_ts": "2026-12-31T21:19:58.590242+00:00",
+   "reasons": [
+    "15m: still making lower lows",
+    "5m: still making lower lows"
+   ],
+   "status": "watching",
+   "symbol": "durag"
+  },
+  "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
+   "checks": 2,
+   "fdv": 41517,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T10:15:34.250862+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-31T15:46:12+00:00",
-   "liq": 14607.25,
+   "last_check": "2026-12-31T21:34:39+00:00",
+   "liq": 14216.24,
    "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
    "pass_ts": "2026-12-31T10:15:34.250862+00:00",
    "reasons": [
     "15m: still making lower lows",
-    "5m: broke below its latest higher low"
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "PLUTO"
@@ -53,6 +70,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2026-12-31T15:46:12+00:00",
+ "updated": "2026-12-31T21:34:39+00:00",
  "window_h": 24
 }
