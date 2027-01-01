@@ -3,22 +3,23 @@
  "tokens": {
   "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": {
    "checks": 1,
-   "fdv": 12510,
+   "fdv": 4692,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T21:19:58.590242+00:00",
    "label": null,
-   "last_check": "2027-01-01T10:15:24+00:00",
-   "liq": 6478.14,
+   "last_check": "2027-01-01T18:33:42+00:00",
+   "liq": 3557.98,
    "mint": "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW",
    "pass_ts": "2026-12-31T21:19:58.590242+00:00",
    "reasons": [
-    "liquidity $6K < $10K; entry check skipped"
+    "liquidity $4K < $10K; entry check skipped"
    ],
    "status": "low_liq",
    "symbol": "durag"
   },
   "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
    "checks": 4,
+   "expired_at": "2027-01-01T18:33:42+00:00",
    "fdv": 24545,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T10:15:34.250862+00:00",
@@ -31,7 +32,7 @@
     "15m: still making lower lows",
     "5m: still making lower lows"
    ],
-   "status": "watching",
+   "status": "expired",
    "symbol": "PLUTO"
   },
   "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": {
@@ -52,6 +53,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2027-01-01T10:15:24+00:00",
+ "updated": "2027-01-01T18:33:42+00:00",
  "window_h": 24
 }
