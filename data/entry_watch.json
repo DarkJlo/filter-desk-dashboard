@@ -3,32 +3,33 @@
  "tokens": {
   "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": {
    "checks": 1,
-   "fdv": 27185,
+   "fdv": 12510,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T21:19:58.590242+00:00",
    "label": null,
-   "last_check": "2027-01-01T02:09:50+00:00",
-   "liq": 9977.02,
+   "last_check": "2027-01-01T10:15:24+00:00",
+   "liq": 6478.14,
    "mint": "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW",
    "pass_ts": "2026-12-31T21:19:58.590242+00:00",
    "reasons": [
-    "liquidity $10K < $10K; entry check skipped"
+    "liquidity $6K < $10K; entry check skipped"
    ],
    "status": "low_liq",
    "symbol": "durag"
   },
   "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
-   "checks": 3,
-   "fdv": 34501,
+   "checks": 4,
+   "fdv": 24545,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T10:15:34.250862+00:00",
    "label": "WAIT",
-   "last_check": "2027-01-01T02:09:50+00:00",
-   "liq": 12970.48,
+   "last_check": "2027-01-01T10:15:24+00:00",
+   "liq": 11063.27,
    "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
    "pass_ts": "2026-12-31T10:15:34.250862+00:00",
    "reasons": [
-    "15m: still making lower lows"
+    "15m: still making lower lows",
+    "5m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "PLUTO"
@@ -51,6 +52,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2027-01-01T02:09:50+00:00",
+ "updated": "2027-01-01T10:15:24+00:00",
  "window_h": 24
 }
