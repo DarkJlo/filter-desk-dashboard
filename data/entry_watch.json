@@ -1,53 +1,34 @@
 {
  "min_liq": 10000,
  "tokens": {
-  "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump": {
-   "checks": 3,
-   "fdv": 76144,
-   "first_label": "WAIT",
-   "first_wait": "2026-12-25T01:08:45.953742+00:00",
-   "label": "WAIT",
-   "last_check": "2026-12-25T16:51:37+00:00",
-   "liq": 18064.23,
-   "mint": "38FtKxpwW6tezp5GgSZaBFE5bHGLAN4QdfnMrWCEpump",
-   "pass_ts": "2026-12-25T01:08:45.953742+00:00",
-   "reasons": [
-    "15m: still making lower lows",
-    "5m: still making lower lows"
-   ],
-   "status": "killed",
-   "symbol": "Kekius"
-  },
   "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": {
    "checks": 1,
-   "fdv": 51435,
+   "fdv": 27185,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T21:19:58.590242+00:00",
-   "label": "WAIT",
-   "last_check": "2026-12-31T21:34:39+00:00",
-   "liq": 14101.83,
+   "label": null,
+   "last_check": "2027-01-01T02:09:50+00:00",
+   "liq": 9977.02,
    "mint": "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW",
    "pass_ts": "2026-12-31T21:19:58.590242+00:00",
    "reasons": [
-    "15m: still making lower lows",
-    "5m: still making lower lows"
+    "liquidity $10K < $10K; entry check skipped"
    ],
-   "status": "watching",
+   "status": "low_liq",
    "symbol": "durag"
   },
   "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
-   "checks": 2,
-   "fdv": 41517,
+   "checks": 3,
+   "fdv": 34501,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T10:15:34.250862+00:00",
    "label": "WAIT",
-   "last_check": "2026-12-31T21:34:39+00:00",
-   "liq": 14216.24,
+   "last_check": "2027-01-01T02:09:50+00:00",
+   "liq": 12970.48,
    "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
    "pass_ts": "2026-12-31T10:15:34.250862+00:00",
    "reasons": [
-    "15m: still making lower lows",
-    "5m: still making lower lows"
+    "15m: still making lower lows"
    ],
    "status": "watching",
    "symbol": "PLUTO"
@@ -70,6 +51,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2026-12-31T21:34:39+00:00",
+ "updated": "2027-01-01T02:09:50+00:00",
  "window_h": 24
 }
