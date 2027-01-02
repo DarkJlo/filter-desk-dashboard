@@ -3,6 +3,7 @@
  "tokens": {
   "82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": {
    "checks": 1,
+   "expired_at": "2027-01-02T00:13:02+00:00",
    "fdv": 4692,
    "first_label": "WAIT",
    "first_wait": "2026-12-31T21:19:58.590242+00:00",
@@ -14,7 +15,7 @@
    "reasons": [
     "liquidity $4K < $10K; entry check skipped"
    ],
-   "status": "low_liq",
+   "status": "expired",
    "symbol": "durag"
   },
   "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": {
@@ -53,6 +54,6 @@
    "symbol": "WLCCC"
   }
  },
- "updated": "2027-01-01T18:33:42+00:00",
+ "updated": "2027-01-02T00:13:02+00:00",
  "window_h": 24
 }
